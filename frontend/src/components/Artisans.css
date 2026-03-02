@@ -1,0 +1,103 @@
+.artisans {
+  background: #faf8f5;
+  padding: 6rem 2rem;
+}
+
+.artisans-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.artisans-container h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 500;
+  color: #1a1a1a;
+  margin-bottom: 0.75rem;
+}
+
+.artisans-subtitle {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1rem;
+  color: #6b6b6b;
+  max-width: 500px;
+  margin: 0 auto 3rem;
+  line-height: 1.6;
+}
+
+.artisan-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.artisan-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.artisan-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.artisan-image {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.artisan-info {
+  padding: 1.5rem;
+  text-align: left;
+}
+
+.artisan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.25rem;
+}
+
+.artisan-name {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #1a1a1a;
+}
+
+.artisan-rating {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  color: #c9a962;
+}
+
+.artisan-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: #c9a962;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.artisan-specialty {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  color: #6b6b6b;
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .artisan-cards {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,50 @@
+.tattoo-studio {
+  background: #2d2d2d;
+  padding: 6rem 2rem;
+}
+
+.tattoo-studio-container {
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 12px;
+  padding: 4rem;
+}
+
+.tattoo-studio .section-tag {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: #c9a962;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.tattoo-studio h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 500;
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.tattoo-studio p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.browse-link {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: white;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.browse-link:hover {
+  color: #c9a962;
+}

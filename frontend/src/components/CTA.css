@@ -1,0 +1,44 @@
+.cta {
+  background: linear-gradient(90deg, #d4a574 0%, #e8c4b8 100%);
+  padding: 6rem 2rem;
+}
+
+.cta-content {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta-content h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 500;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+}
+
+.cta-content p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.1rem;
+  color: #2d2d2d;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.cta-btn {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: white;
+  background: #2d2d2d;
+  padding: 1rem 2.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.2s;
+}
+
+.cta-btn:hover {
+  background: #1a1a1a;
+}
